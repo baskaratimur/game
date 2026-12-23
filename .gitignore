@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.local/
+.env
+*.log
+TheLastLight/.godot/
+TheLastLight/.godot
+*.tmp
+# web/ is committed for Render

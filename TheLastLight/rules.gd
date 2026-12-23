@@ -1,0 +1,44 @@
+﻿extends RefCounted
+
+const HEALTH := 3
+const MAG := 5
+const RELOAD := 2.5
+const FIRE_DELAY := 0.19
+const RANGE := 50.0
+const SPRAY := 2.0
+const LIGHT := 10.0
+const WALK := 3.4
+const RUN := 5.8
+const SNEAK := 1.65
+const MOUSE := 0.0023
+const NOISE_SHOT := 32.0
+const NOISE_SPRAY := 8.0
+const NOISE_RUN := 13.0
+const NOISE_WALK := 3.4
+const BEAM_NOTICE := 5.0
+const MUFFLE := 0.54
+const AUDIBLE := 18.0
+const DARK_SIGHT := 2.0
+const SIGHT := 11.0
+const TRACK := 7.0
+const PATROL := 1.58
+const HUNT := 3.95
+const SEARCH := 2.35
+const LISTEN := 1.6
+const STRIKE := 1.55
+const WARNING := 0.68
+const RECOVER := 1.45
+# Hit recovery blocks attacks only. Locomotion continues.
+const LAND_DELAY := 1.15
+const DODGE_SPEED := 9.0
+const FLINCH_TIME := 0.19
+const WOUNDED_SPEED := 1.25
+const FEIGN_CHANCE := 0.30
+const FEIGN_MIN := 3.0
+const FEIGN_MAX := 7.0
+const WAKE_RADIUS := 3.0
+const FALL_TIME := 0.42
+const RISE_TIME := 0.54
+const START := Vector3(0, 0, 6)
+const ROOT_SPAWNS := [Vector3(0.92,0,-11.6),Vector3(-0.75,0,-11.85),Vector3(0.35,0,-11.7)]
+const PATROL_ENDS := [Vector3(0,0,3), Vector3(0,0,-21)]

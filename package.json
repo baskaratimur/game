@@ -1,0 +1,15 @@
+{
+  "name":"the-last-light",
+  "version":"0.4.0",
+  "private":true,
+  "engines":{"node":">=22 <25"},
+  "scripts":{
+    "build":"tsc -p tsconfig.json",
+    "start":"node dist/server.js",
+    "test":"npm run build && node --test tests/*.test.cjs",
+    "verify:web":"node scripts/check-web.cjs",
+    "build:render":"npm run build && npm run verify:web"
+  },
+  "dependencies":{"dotenv":"16.6.1","express":"5.2.1","ws":"8.19.0"},
+  "devDependencies":{"@types/express":"5.0.6","@types/node":"22.15.21","@types/ws":"8.18.1","typescript":"5.9.3"}
+}
